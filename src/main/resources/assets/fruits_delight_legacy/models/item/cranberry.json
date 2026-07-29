@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "fruits_delight_legacy:item/cranberry"
+  }
+}

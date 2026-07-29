@@ -1,0 +1,29 @@
+{
+    "type":  "minecraft:crafting_shapeless",
+    "ingredients":  [
+                        {
+                            "type":  "forge:ore_dict",
+                            "ore":  "cropHawberry"
+                        },
+                        {
+                            "type":  "forge:ore_dict",
+                            "ore":  "cropHawberry"
+                        },
+                        {
+                            "type":  "forge:ore_dict",
+                            "ore":  "cropHawberry"
+                        },
+                        {
+                            "item":  "minecraft:stick"
+                        },
+                        {
+                            "item":  "minecraft:sugar"
+                        },
+                        {
+                            "item":  "minecraft:sugar"
+                        }
+                    ],
+    "result":  {
+                   "item":  "fruits_delight_legacy:hawberry_stick"
+               }
+}

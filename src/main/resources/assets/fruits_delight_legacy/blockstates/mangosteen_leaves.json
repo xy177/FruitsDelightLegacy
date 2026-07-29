@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=flowers": {
+      "model": "fruits_delight_legacy:mangosteen_flowers"
+    },
+    "type=fruits": {
+      "model": "fruits_delight_legacy:mangosteen_fruits"
+    },
+    "type=leaves": {
+      "model": "fruits_delight_legacy:mangosteen_leaves"
+    }
+  }
+}

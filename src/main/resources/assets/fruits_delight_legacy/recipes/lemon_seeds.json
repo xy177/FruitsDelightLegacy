@@ -1,0 +1,11 @@
+{
+    "type":  "minecraft:crafting_shapeless",
+    "ingredients":  [
+                        {
+                            "item":  "fruits_delight_legacy:lemon"
+                        }
+                    ],
+    "result":  {
+                   "item":  "fruits_delight_legacy:lemon_seeds"
+               }
+}

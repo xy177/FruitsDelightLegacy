@@ -1,0 +1,10 @@
+{
+  "parent": "fruits_delight_legacy:block/jam_bottle_block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "body": "fruits_delight_legacy:block/jam_bottle_body",
+    "cap_bottom": "fruits_delight_legacy:block/jam_bottle_cap_bottom",
+    "cap_top": "fruits_delight_legacy:block/jam_bottle_cap_top",
+    "content": "fruits_delight_legacy:block/jam_content"
+  }
+}

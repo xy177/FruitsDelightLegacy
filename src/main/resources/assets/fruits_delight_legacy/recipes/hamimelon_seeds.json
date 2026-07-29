@@ -1,0 +1,11 @@
+{
+    "type":  "minecraft:crafting_shapeless",
+    "ingredients":  [
+                        {
+                            "item":  "fruits_delight_legacy:hamimelon_slice"
+                        }
+                    ],
+    "result":  {
+                   "item":  "fruits_delight_legacy:hamimelon_seeds"
+               }
+}

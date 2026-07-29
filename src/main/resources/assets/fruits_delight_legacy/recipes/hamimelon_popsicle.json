@@ -1,0 +1,22 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    " MM",
+                    "IMM",
+                    "SI "
+                ],
+    "key":  {
+                "I":  {
+                          "item":  "minecraft:ice"
+                      },
+                "M":  {
+                          "item":  "fruits_delight_legacy:hamimelon_slice"
+                      },
+                "S":  {
+                          "item":  "minecraft:stick"
+                      }
+            },
+    "result":  {
+                   "item":  "fruits_delight_legacy:hamimelon_popsicle"
+               }
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "replace": "never",
+    "allowMissing": true,
+    "canFluidFlow": true,
+    "blockId": [
+      "fruits_delight_legacy:apple_leaves",
+      "fruits_delight_legacy:bayberry_leaves",
+      "fruits_delight_legacy:durian_leaves",
+      "fruits_delight_legacy:fig_leaves",
+      "fruits_delight_legacy:hawberry_leaves",
+      "fruits_delight_legacy:kiwi_leaves",
+      "fruits_delight_legacy:lychee_leaves",
+      "fruits_delight_legacy:mango_leaves",
+      "fruits_delight_legacy:mangosteen_leaves",
+      "fruits_delight_legacy:orange_leaves",
+      "fruits_delight_legacy:peach_leaves",
+      "fruits_delight_legacy:pear_leaves",
+      "fruits_delight_legacy:persimmon_leaves"
+    ]
+  }
+]

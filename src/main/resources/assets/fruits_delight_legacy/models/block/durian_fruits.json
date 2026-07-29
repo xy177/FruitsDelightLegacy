@@ -1,0 +1,8 @@
+{
+  "parent": "fruits_delight_legacy:block/durian_base",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "side": "fruits_delight_legacy:block/durian_side",
+    "top": "fruits_delight_legacy:block/durian_top"
+  }
+}

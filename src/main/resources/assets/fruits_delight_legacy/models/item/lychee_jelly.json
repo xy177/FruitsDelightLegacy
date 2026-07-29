@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "fruits_delight_legacy:item/jam_bottle",
+    "layer1": "fruits_delight_legacy:item/lychee_jam"
+  }
+}

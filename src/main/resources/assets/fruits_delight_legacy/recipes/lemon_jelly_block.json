@@ -1,0 +1,32 @@
+{
+    "type":  "minecraft:crafting_shapeless",
+    "ingredients":  [
+                        {
+                            "item":  "fruits_delight_legacy:lemon_jelly"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:lemon_jelly"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:lemon_jelly"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:lemon_jelly"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:lemon_jelly"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:lemon_jelly"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:lemon_jelly"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:lemon_jelly"
+                        }
+                    ],
+    "result":  {
+                   "item":  "fruits_delight_legacy:lemon_jelly_block"
+               }
+}

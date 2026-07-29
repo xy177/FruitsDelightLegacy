@@ -1,0 +1,8 @@
+{
+  "parent": "fruits_delight_legacy:block/fig_pudding_base_3",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "bottom": "fruits_delight_legacy:block/fig_pudding_bottom",
+    "top": "fruits_delight_legacy:block/fig_pudding_top"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "fruits_delight_legacy:blueberry_bush_small"
+    },
+    "age=1": {
+      "model": "fruits_delight_legacy:blueberry_bush_small"
+    },
+    "age=2": {
+      "model": "fruits_delight_legacy:blueberry_bush"
+    },
+    "age=3": {
+      "model": "fruits_delight_legacy:blueberry_bush_flowers"
+    },
+    "age=4": {
+      "model": "fruits_delight_legacy:blueberry_bush_fruits"
+    }
+  }
+}

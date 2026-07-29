@@ -1,0 +1,12 @@
+{
+    "type":  "minecraft:crafting_shapeless",
+    "ingredients":  [
+                        {
+                            "item":  "fruits_delight_legacy:persimmon_crate"
+                        }
+                    ],
+    "result":  {
+                   "item":  "fruits_delight_legacy:persimmon",
+                   "count":  9
+               }
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=flowers": {
+      "model": "fruits_delight_legacy:hawberry_flowers"
+    },
+    "type=fruits": {
+      "model": "fruits_delight_legacy:hawberry_fruits"
+    },
+    "type=leaves": {
+      "model": "fruits_delight_legacy:hawberry_leaves"
+    }
+  }
+}

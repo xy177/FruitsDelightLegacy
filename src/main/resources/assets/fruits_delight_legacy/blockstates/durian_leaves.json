@@ -1,0 +1,36 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "fruits_delight_legacy:durian_leaves"
+      },
+      "when": {
+        "phase": "leaves|budding|leaf_flowers|leaf_small|leaf_fruits"
+      }
+    },
+    {
+      "apply": {
+        "model": "fruits_delight_legacy:durian_flowers"
+      },
+      "when": {
+        "phase": "hanging_flowers|leaf_flowers"
+      }
+    },
+    {
+      "apply": {
+        "model": "fruits_delight_legacy:durian_small"
+      },
+      "when": {
+        "phase": "hanging_small|leaf_small"
+      }
+    },
+    {
+      "apply": {
+        "model": "fruits_delight_legacy:durian_fruits"
+      },
+      "when": {
+        "phase": "hanging_fruits|leaf_fruits"
+      }
+    }
+  ]
+}

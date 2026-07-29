@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "fruits_delight_legacy:item/jelly_bread",
+    "layer1": "fruits_delight_legacy:item/jelly_bread_filler_0"
+  }
+}

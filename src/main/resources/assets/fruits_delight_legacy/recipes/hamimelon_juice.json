@@ -1,0 +1,23 @@
+{
+    "type":  "minecraft:crafting_shapeless",
+    "ingredients":  [
+                        {
+                            "item":  "minecraft:glass_bottle"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:hamimelon_slice"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:hamimelon_slice"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:hamimelon_slice"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:hamimelon_slice"
+                        }
+                    ],
+    "result":  {
+                   "item":  "fruits_delight_legacy:hamimelon_juice"
+               }
+}

@@ -1,0 +1,25 @@
+{
+    "parent":  "minecraft:block/cauldron_level3",
+    "display":  {
+                    "gui":  {
+                                "rotation":  [
+                                                 30,
+                                                 225,
+                                                 0
+                                             ],
+                                "scale":  [
+                                              0.625,
+                                              0.625,
+                                              0.625
+                                          ]
+                            }
+                },
+    "textures":  {
+                     "bottom":  "minecraft:blocks/cauldron_bottom",
+                     "inside":  "minecraft:blocks/cauldron_inner",
+                     "particle":  "minecraft:blocks/cauldron_side",
+                     "side":  "minecraft:blocks/cauldron_side",
+                     "top":  "minecraft:blocks/cauldron_top",
+                     "water":  "fruits_delight_legacy:block/jello"
+                 }
+}

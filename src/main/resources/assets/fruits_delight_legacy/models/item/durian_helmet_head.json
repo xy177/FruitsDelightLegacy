@@ -1,0 +1,8 @@
+{
+  "parent": "fruits_delight_legacy:item/durian_helmet_base",
+  "textures": {
+    "inner": "fruits_delight_legacy:item/durian_helmet_inner",
+    "top": "fruits_delight_legacy:block/durian_top",
+    "upper": "fruits_delight_legacy:item/durian_helmet_side"
+  }
+}

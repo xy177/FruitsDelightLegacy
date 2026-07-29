@@ -1,0 +1,36 @@
+{
+    "type":  "minecraft:crafting_shapeless",
+    "ingredients":  [
+                        {
+                            "item":  "fruits_delight_legacy:lemon_jello_block"
+                        },
+                        {
+                            "item":  "minecraft:bowl"
+                        },
+                        {
+                            "item":  "minecraft:bowl"
+                        },
+                        {
+                            "item":  "minecraft:bowl"
+                        },
+                        {
+                            "item":  "minecraft:bowl"
+                        },
+                        {
+                            "item":  "minecraft:bowl"
+                        },
+                        {
+                            "item":  "minecraft:bowl"
+                        },
+                        {
+                            "item":  "minecraft:bowl"
+                        },
+                        {
+                            "item":  "minecraft:bowl"
+                        }
+                    ],
+    "result":  {
+                   "item":  "fruits_delight_legacy:lemon_jello",
+                   "count":  8
+               }
+}

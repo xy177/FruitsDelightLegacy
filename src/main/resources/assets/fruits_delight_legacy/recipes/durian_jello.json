@@ -1,0 +1,36 @@
+{
+    "type":  "minecraft:crafting_shapeless",
+    "ingredients":  [
+                        {
+                            "item":  "fruits_delight_legacy:durian_jello_block"
+                        },
+                        {
+                            "item":  "minecraft:bowl"
+                        },
+                        {
+                            "item":  "minecraft:bowl"
+                        },
+                        {
+                            "item":  "minecraft:bowl"
+                        },
+                        {
+                            "item":  "minecraft:bowl"
+                        },
+                        {
+                            "item":  "minecraft:bowl"
+                        },
+                        {
+                            "item":  "minecraft:bowl"
+                        },
+                        {
+                            "item":  "minecraft:bowl"
+                        },
+                        {
+                            "item":  "minecraft:bowl"
+                        }
+                    ],
+    "result":  {
+                   "item":  "fruits_delight_legacy:durian_jello",
+                   "count":  8
+               }
+}

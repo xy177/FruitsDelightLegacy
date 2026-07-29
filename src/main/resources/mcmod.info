@@ -1,0 +1,29 @@
+[
+  {
+    "modid": "fruits_delight_legacy",
+    "name": "Fruits Delight Legacy",
+    "description": "Fruits Delight 的 Minecraft Forge 1.12.2 移植版，为 Farmer's Delight Legacy 带来果树、作物、果酱、果冻、饮品与料理。\nA Minecraft Forge 1.12.2 legacy port of Fruits Delight, bringing fruit trees, crops, preserves, drinks, and meals to Farmer's Delight Legacy.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "https://github.com/xy177/FruitsDelightLegacy",
+    "updateUrl": "",
+    "authorList": ["xy177"],
+    "credits": "Legacy port by xy177. Based on Fruits Delight by LightLand Team and lcy0x1. Original project: https://github.com/Minecraft-LightLand/FruitsDelight",
+    "logoFile": "art/logo.png",
+    "screenshots": [],
+    "dependencies": [
+      "required-after:farmersdelight",
+      "required-after:mixinbooter@[10.7,)",
+      "after:futuremc",
+      "after:da",
+      "after:depthsupdate",
+      "after:suikecherry",
+      "after:biomesoplenty",
+      "after:bonsaitrees",
+      "after:nutrition",
+      "after:toughasnails",
+      "before:sereneseasons"
+    ],
+    "license": "LGPL-2.1"
+  }
+]

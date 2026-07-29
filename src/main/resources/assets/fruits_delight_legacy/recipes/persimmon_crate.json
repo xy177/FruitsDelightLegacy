@@ -1,0 +1,16 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "XXX",
+                    "XXX",
+                    "XXX"
+                ],
+    "key":  {
+                "X":  {
+                          "item":  "fruits_delight_legacy:persimmon"
+                      }
+            },
+    "result":  {
+                   "item":  "fruits_delight_legacy:persimmon_crate"
+               }
+}

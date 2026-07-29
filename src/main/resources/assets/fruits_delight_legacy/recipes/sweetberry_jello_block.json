@@ -1,0 +1,32 @@
+{
+    "type":  "minecraft:crafting_shapeless",
+    "ingredients":  [
+                        {
+                            "item":  "fruits_delight_legacy:sweetberry_jello"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:sweetberry_jello"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:sweetberry_jello"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:sweetberry_jello"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:sweetberry_jello"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:sweetberry_jello"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:sweetberry_jello"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:sweetberry_jello"
+                        }
+                    ],
+    "result":  {
+                   "item":  "fruits_delight_legacy:sweetberry_jello_block"
+               }
+}

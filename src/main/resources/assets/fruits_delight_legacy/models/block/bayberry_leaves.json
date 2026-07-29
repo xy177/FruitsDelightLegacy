@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/leaves",
+  "textures": {
+    "all": "fruits_delight_legacy:block/bayberry_leaves"
+  }
+}

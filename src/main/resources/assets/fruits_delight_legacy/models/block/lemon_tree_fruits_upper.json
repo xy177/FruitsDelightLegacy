@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "fruits_delight_legacy:block/lemon_tree_fruits_top",
+    "particle": "fruits_delight_legacy:block/lemon_tree_fruits_upper",
+    "side": "fruits_delight_legacy:block/lemon_tree_fruits_upper"
+  }
+}

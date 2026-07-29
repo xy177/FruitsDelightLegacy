@@ -1,0 +1,9 @@
+{
+  "parent": "fruits_delight_legacy:block/tall_bush_item",
+  "textures": {
+    "lower": "fruits_delight_legacy:block/lemon_tree_lower",
+    "top": "fruits_delight_legacy:block/lemon_tree_top",
+    "trunk": "fruits_delight_legacy:block/lemon_tree_trunk",
+    "upper": "fruits_delight_legacy:block/lemon_tree_upper"
+  }
+}

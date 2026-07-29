@@ -1,0 +1,12 @@
+{
+    "type":  "minecraft:crafting_shapeless",
+    "ingredients":  [
+                        {
+                            "item":  "fruits_delight_legacy:pear_crate"
+                        }
+                    ],
+    "result":  {
+                   "item":  "fruits_delight_legacy:pear",
+                   "count":  9
+               }
+}

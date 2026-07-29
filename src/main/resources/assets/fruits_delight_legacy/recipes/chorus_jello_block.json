@@ -1,0 +1,32 @@
+{
+    "type":  "minecraft:crafting_shapeless",
+    "ingredients":  [
+                        {
+                            "item":  "fruits_delight_legacy:chorus_jello"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:chorus_jello"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:chorus_jello"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:chorus_jello"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:chorus_jello"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:chorus_jello"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:chorus_jello"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:chorus_jello"
+                        }
+                    ],
+    "result":  {
+                   "item":  "fruits_delight_legacy:chorus_jello_block"
+               }
+}

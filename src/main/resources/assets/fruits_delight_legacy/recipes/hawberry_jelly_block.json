@@ -1,0 +1,32 @@
+{
+    "type":  "minecraft:crafting_shapeless",
+    "ingredients":  [
+                        {
+                            "item":  "fruits_delight_legacy:hawberry_jelly"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:hawberry_jelly"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:hawberry_jelly"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:hawberry_jelly"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:hawberry_jelly"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:hawberry_jelly"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:hawberry_jelly"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:hawberry_jelly"
+                        }
+                    ],
+    "result":  {
+                   "item":  "fruits_delight_legacy:hawberry_jelly_block"
+               }
+}

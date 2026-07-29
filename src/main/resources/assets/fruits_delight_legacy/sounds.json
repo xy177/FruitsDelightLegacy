@@ -1,0 +1,74 @@
+{
+  "block.sweet_berry_bush.pick_berries": {
+    "subtitle": "subtitles.block.sweet_berry_bush.pick_berries",
+    "sounds": [
+      "fruits_delight_legacy:item/sweet_berries/pick_from_bush1",
+      "fruits_delight_legacy:item/sweet_berries/pick_from_bush2"
+    ]
+  },
+  "item.honey_bottle.drink": {
+    "subtitle": "subtitles.item.honey_bottle.drink",
+    "sounds": [
+      "fruits_delight_legacy:item/bottle/drink_honey1",
+      "fruits_delight_legacy:item/bottle/drink_honey2",
+      {
+        "name": "fruits_delight_legacy:item/bottle/drink_honey3",
+        "volume": 0.35
+      },
+      {
+        "name": "fruits_delight_legacy:item/bottle/drink_honey3",
+        "volume": 0.75
+      }
+    ]
+  },
+  "block.honey_block.break": {
+    "subtitle": "subtitles.block.generic.break",
+    "sounds": [
+      "fruits_delight_legacy:block/honey_block/break1",
+      "fruits_delight_legacy:block/honey_block/break2",
+      "fruits_delight_legacy:block/honey_block/break3",
+      "fruits_delight_legacy:block/honey_block/break4",
+      "fruits_delight_legacy:block/honey_block/break5"
+    ]
+  },
+  "block.honey_block.fall": {
+    "subtitle": "subtitles.block.generic.fall",
+    "sounds": [
+      "fruits_delight_legacy:block/honey_block/step1",
+      "fruits_delight_legacy:block/honey_block/step2",
+      "fruits_delight_legacy:block/honey_block/step3",
+      "fruits_delight_legacy:block/honey_block/step4",
+      "fruits_delight_legacy:block/honey_block/step5"
+    ]
+  },
+  "block.honey_block.hit": {
+    "subtitle": "subtitles.block.generic.hit",
+    "sounds": [
+      "fruits_delight_legacy:block/honey_block/step1",
+      "fruits_delight_legacy:block/honey_block/step2",
+      "fruits_delight_legacy:block/honey_block/step3",
+      "fruits_delight_legacy:block/honey_block/step4",
+      "fruits_delight_legacy:block/honey_block/step5"
+    ]
+  },
+  "block.honey_block.place": {
+    "subtitle": "subtitles.block.generic.place",
+    "sounds": [
+      "fruits_delight_legacy:block/honey_block/break1",
+      "fruits_delight_legacy:block/honey_block/break2",
+      "fruits_delight_legacy:block/honey_block/break3",
+      "fruits_delight_legacy:block/honey_block/break4",
+      "fruits_delight_legacy:block/honey_block/break5"
+    ]
+  },
+  "block.honey_block.step": {
+    "subtitle": "subtitles.block.generic.footsteps",
+    "sounds": [
+      "fruits_delight_legacy:block/honey_block/step1",
+      "fruits_delight_legacy:block/honey_block/step2",
+      "fruits_delight_legacy:block/honey_block/step3",
+      "fruits_delight_legacy:block/honey_block/step4",
+      "fruits_delight_legacy:block/honey_block/step5"
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "fruits_delight_legacy:block/tinted",
+  "render_type": "minecraft:translucent",
+  "textures": {
+    "all": "fruits_delight_legacy:block/jelly"
+  }
+}

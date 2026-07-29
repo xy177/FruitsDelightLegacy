@@ -1,0 +1,32 @@
+{
+    "type":  "minecraft:crafting_shapeless",
+    "ingredients":  [
+                        {
+                            "item":  "fruits_delight_legacy:mangosteen_jello"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:mangosteen_jello"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:mangosteen_jello"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:mangosteen_jello"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:mangosteen_jello"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:mangosteen_jello"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:mangosteen_jello"
+                        },
+                        {
+                            "item":  "fruits_delight_legacy:mangosteen_jello"
+                        }
+                    ],
+    "result":  {
+                   "item":  "fruits_delight_legacy:mangosteen_jello_block"
+               }
+}

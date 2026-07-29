@@ -1,0 +1,19 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "ABA"
+                ],
+    "key":  {
+                "A":  {
+                          "item":  "minecraft:wheat"
+                      },
+                "B":  {
+                          "type":  "forge:ore_dict",
+                          "ore":  "cropCranberry"
+                      }
+            },
+    "result":  {
+                   "item":  "fruits_delight_legacy:cranberry_cookie",
+                   "count":  8
+               }
+}

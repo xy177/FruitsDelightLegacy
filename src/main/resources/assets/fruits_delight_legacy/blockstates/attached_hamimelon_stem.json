@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "fruits_delight_legacy:attached_hamimelon_stem",
+      "y": 180
+    },
+    "facing=north": {
+      "model": "fruits_delight_legacy:attached_hamimelon_stem",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "fruits_delight_legacy:attached_hamimelon_stem",
+      "y": 270
+    },
+    "facing=west": {
+      "model": "fruits_delight_legacy:attached_hamimelon_stem"
+    }
+  }
+}

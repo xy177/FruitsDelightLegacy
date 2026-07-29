@@ -1,0 +1,6 @@
+{
+  "parent": "fruits_delight_legacy:block/fried_rice_base_2",
+  "textures": {
+    "food": "fruits_delight_legacy:block/pineapple_fried_rice"
+  }
+}

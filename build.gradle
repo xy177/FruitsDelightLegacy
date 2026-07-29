@@ -1,0 +1,108 @@
+buildscript {
+    repositories {
+        maven { url = 'https://maven.minecraftforge.net/' }
+        maven { url = 'https://repo.spongepowered.org/repository/maven-public/' }
+        mavenCentral()
+    }
+    dependencies {
+        classpath 'net.minecraftforge.gradle:ForgeGradle:3.+'
+        classpath 'org.spongepowered:mixingradle:0.7-SNAPSHOT'
+    }
+}
+
+apply plugin: 'net.minecraftforge.gradle'
+apply plugin: 'org.spongepowered.mixin'
+apply plugin: 'eclipse'
+apply plugin: 'maven-publish'
+
+version = '1.0.0'
+group = 'xy177.fruitsdelightlegacy'
+archivesBaseName = 'fruits-delight-legacy'
+
+sourceCompatibility = targetCompatibility = compileJava.sourceCompatibility = compileJava.targetCompatibility = '1.8'
+compileJava.options.encoding = 'UTF-8'
+
+repositories {
+    maven { url = 'https://maven.cleanroommc.com' }
+    flatDir {
+        dirs 'libs'
+    }
+}
+
+minecraft {
+    mappings channel: 'snapshot', version: '20171003-1.12'
+
+    runs {
+        client {
+            workingDirectory project.file('run')
+            property 'fml.coreMods.load', 'zone.rong.mixinbooter.MixinBooterPlugin,xy177.fruitsdelightlegacy.core.FruitsDelightLegacyMixinLoader'
+            property 'forge.logging.markers', 'SCAN,REGISTRIES,REGISTRYDUMP'
+            property 'forge.logging.console.level', 'debug'
+        }
+
+        server {
+            workingDirectory project.file('run')
+            property 'fml.coreMods.load', 'zone.rong.mixinbooter.MixinBooterPlugin,xy177.fruitsdelightlegacy.core.FruitsDelightLegacyMixinLoader'
+            property 'forge.logging.markers', 'SCAN,REGISTRIES,REGISTRYDUMP'
+            property 'forge.logging.console.level', 'debug'
+        }
+    }
+}
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.12.2-14.23.5.2859'
+    implementation fg.deobf('blank:FarmersDelightLegacy-1.1.3-fix1:jar')
+    implementation 'zone.rong:mixinbooter:10.7'
+    compileOnly fg.deobf('blank:jei_1.12.2-4.16.1.1013:jar')
+    annotationProcessor 'zone.rong:mixinbooter:11.5'
+}
+
+mixin {
+    add sourceSets.main, 'mixins.fruits_delight_legacy.refmap.json'
+}
+
+processResources {
+    inputs.property 'version', project.version
+    inputs.property 'mcversion', '1.12.2'
+
+    from(sourceSets.main.resources.srcDirs) {
+        include 'mcmod.info'
+        expand 'version': project.version, 'mcversion': '1.12.2'
+    }
+
+    from(sourceSets.main.resources.srcDirs) {
+        exclude 'mcmod.info'
+    }
+}
+
+jar {
+    manifest {
+        attributes([
+            'Specification-Title': 'fruits_delight_legacy',
+            'Specification-Vendor': 'xy177',
+            'Specification-Version': '1',
+            'Implementation-Title': project.name,
+            'Implementation-Version': "${version}",
+            'Implementation-Vendor': 'xy177',
+            'FMLCorePlugin': 'xy177.fruitsdelightlegacy.core.FruitsDelightLegacyMixinLoader',
+            'FMLCorePluginContainsFMLMod': 'true',
+            'MixinConfigs': 'mixins.fruits_delight_legacy.json',
+            'Implementation-Timestamp': new Date().format("yyyy-MM-dd'T'HH:mm:ssZ")
+        ])
+    }
+}
+
+jar.finalizedBy('reobfJar')
+
+publishing {
+    publications {
+        mavenJava(MavenPublication) {
+            artifact jar
+        }
+    }
+    repositories {
+        maven {
+            url "file:///${project.projectDir}/mcmodsrepo"
+        }
+    }
+}

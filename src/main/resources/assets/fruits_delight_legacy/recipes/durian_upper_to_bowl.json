@@ -1,0 +1,11 @@
+{
+    "type":  "minecraft:crafting_shapeless",
+    "ingredients":  [
+                        {
+                            "item":  "fruits_delight_legacy:durian_shell"
+                        }
+                    ],
+    "result":  {
+                   "item":  "minecraft:bowl"
+               }
+}

@@ -1,0 +1,19 @@
+{
+    "type":  "minecraft:crafting_shapeless",
+    "ingredients":  [
+                        {
+                            "item":  "minecraft:glass_bottle"
+                        },
+                        {
+                            "type":  "forge:ore_dict",
+                            "ore":  "cropKiwi"
+                        },
+                        {
+                            "type":  "forge:ore_dict",
+                            "ore":  "cropKiwi"
+                        }
+                    ],
+    "result":  {
+                   "item":  "fruits_delight_legacy:kiwi_juice"
+               }
+}

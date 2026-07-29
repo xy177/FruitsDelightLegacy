@@ -1,0 +1,7 @@
+{
+  "parent": "fruits_delight_legacy:block/mangosteen_cake_base_3",
+  "textures": {
+    "base": "fruits_delight_legacy:block/mangosteen_cake_base",
+    "cake": "fruits_delight_legacy:block/mangosteen_cake_cake"
+  }
+}

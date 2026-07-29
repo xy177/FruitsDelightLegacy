@@ -1,0 +1,40 @@
+{
+    "variants":  {
+                     "level=1":  {
+                                     "model":  "fruits_delight_legacy:cranberry_cauldron"
+                                 },
+                     "level=2":  {
+                                     "model":  "fruits_delight_legacy:cranberry_cauldron"
+                                 },
+                     "level=3":  {
+                                     "model":  "fruits_delight_legacy:cranberry_cauldron"
+                                 },
+                     "level=4":  {
+                                     "model":  "fruits_delight_legacy:cranberry_cauldron"
+                                 },
+                     "level=5":  {
+                                     "model":  "fruits_delight_legacy:cranberry_cauldron"
+                                 },
+                     "level=6":  {
+                                     "model":  "fruits_delight_legacy:cranberry_cauldron"
+                                 },
+                     "level=7":  {
+                                     "model":  "fruits_delight_legacy:cranberry_cauldron"
+                                 },
+                     "level=8":  {
+                                     "model":  "fruits_delight_legacy:cranberry_cauldron"
+                                 },
+                     "level=9":  {
+                                     "model":  "fruits_delight_legacy:cranberry_cauldron"
+                                 },
+                     "level=10":  {
+                                      "model":  "fruits_delight_legacy:cranberry_cauldron"
+                                  },
+                     "level=11":  {
+                                      "model":  "fruits_delight_legacy:cranberry_cauldron"
+                                  },
+                     "level=12":  {
+                                      "model":  "fruits_delight_legacy:cranberry_cauldron"
+                                  }
+                 }
+}

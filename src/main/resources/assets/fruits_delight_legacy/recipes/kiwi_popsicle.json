@@ -1,0 +1,23 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    " MM",
+                    "IMM",
+                    "SI "
+                ],
+    "key":  {
+                "I":  {
+                          "item":  "minecraft:ice"
+                      },
+                "M":  {
+                          "type":  "forge:ore_dict",
+                          "ore":  "cropKiwi"
+                      },
+                "S":  {
+                          "item":  "minecraft:stick"
+                      }
+            },
+    "result":  {
+                   "item":  "fruits_delight_legacy:kiwi_popsicle"
+               }
+}

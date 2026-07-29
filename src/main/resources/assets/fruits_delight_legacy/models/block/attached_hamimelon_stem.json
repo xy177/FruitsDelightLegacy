@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stem_fruit",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "stem": "fruits_delight_legacy:block/hamimelon_stem",
+    "upperstem": "fruits_delight_legacy:block/hamimelon_attached"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "fruits_delight_legacy:block/crate_bottom",
+    "side": "fruits_delight_legacy:block/kiwi_crate_side",
+    "top": "fruits_delight_legacy:block/kiwi_crate_top"
+  }
+}

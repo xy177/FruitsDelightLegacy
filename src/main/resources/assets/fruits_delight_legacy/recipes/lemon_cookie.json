@@ -1,0 +1,24 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    " C ",
+                    "ABA"
+                ],
+    "key":  {
+                "A":  {
+                          "item":  "minecraft:wheat"
+                      },
+                "B":  {
+                          "type":  "forge:ore_dict",
+                          "ore":  "cropLemon"
+                      },
+                "C":  {
+                          "type":  "forge:ore_dict",
+                          "ore":  "listAllmilk"
+                      }
+            },
+    "result":  {
+                   "item":  "fruits_delight_legacy:lemon_cookie",
+                   "count":  8
+               }
+}

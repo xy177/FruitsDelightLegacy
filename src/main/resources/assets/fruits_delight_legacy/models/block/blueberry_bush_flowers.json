@@ -1,0 +1,7 @@
+{
+  "parent": "fruits_delight_legacy:block/bush",
+  "textures": {
+    "cross": "fruits_delight_legacy:block/blueberry_bush_flowers_cross",
+    "face": "fruits_delight_legacy:block/blueberry_bush_flowers_face"
+  }
+}

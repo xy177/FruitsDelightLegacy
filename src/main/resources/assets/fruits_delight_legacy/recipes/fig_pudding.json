@@ -1,0 +1,36 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "MSM",
+                    "EJE",
+                    "FDF"
+                ],
+    "key":  {
+                "D":  {
+                          "type":  "forge:ore_dict",
+                          "ore":  "foodDough"
+                      },
+                "E":  {
+                          "type":  "forge:ore_dict",
+                          "ore":  "listAllEgg"
+                      },
+                "F":  {
+                          "type":  "forge:ore_dict",
+                          "ore":  "cropFig"
+                      },
+                "J":  {
+                          "item":  "fruits_delight_legacy:orange_jelly"
+                      },
+                "M":  {
+                          "type":  "forge:ore_dict",
+                          "ore":  "listAllmilk"
+                      },
+                "S":  {
+                          "type":  "forge:ore_dict",
+                          "ore":  "cropSweetBerry"
+                      }
+            },
+    "result":  {
+                   "item":  "fruits_delight_legacy:fig_pudding"
+               }
+}

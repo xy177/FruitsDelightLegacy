@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "fruits_delight_legacy:block/hamimelon_top",
+    "side": "fruits_delight_legacy:block/hamimelon_side"
+  }
+}

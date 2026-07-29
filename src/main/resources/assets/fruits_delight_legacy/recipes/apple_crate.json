@@ -1,0 +1,16 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "XXX",
+                    "XXX",
+                    "XXX"
+                ],
+    "key":  {
+                "X":  {
+                          "item":  "minecraft:apple"
+                      }
+            },
+    "result":  {
+                   "item":  "fruits_delight_legacy:apple_crate"
+               }
+}
