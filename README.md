@@ -1,6 +1,6 @@
-<p><img src="art/logo.png" width="170" height="50"></p>
+<p><img src="art/logo_hi.png" width="170" height="50"></p>
 
-Discord: [https://discord.gg/BCHNhsDMXz](https://discord.gg/BCHNhsDMXz)
+Discord: [https://discord.gg/GGZjCWuDC5](https://discord.gg/GGZjCWuDC5)
 
 **Required Dependency:**
 
