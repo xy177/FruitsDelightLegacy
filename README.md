@@ -1,4 +1,4 @@
-<p><img src="art/logo_hi.png" width="170" height="50"></p>
+<p><img src="art/logo_hi.png" width="2720" height="800"></p>
 
 Discord: [https://discord.gg/GGZjCWuDC5](https://discord.gg/GGZjCWuDC5)
 
