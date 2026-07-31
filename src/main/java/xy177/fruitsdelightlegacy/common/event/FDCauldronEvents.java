@@ -24,6 +24,7 @@ import xy177.fruitsdelightlegacy.common.food.FDFood;
 import xy177.fruitsdelightlegacy.common.food.FruitType;
 import xy177.fruitsdelightlegacy.common.registry.FDBlocks;
 import xy177.fruitsdelightlegacy.common.registry.FDItems;
+import xy177.fruitsdelightlegacy.compat.inspirations.InspirationsCompat;
 
 @Mod.EventBusSubscriber(modid = FruitsDelightLegacy.MODID)
 public final class FDCauldronEvents {
@@ -43,7 +44,7 @@ public final class FDCauldronEvents {
     public static void onRightClickCauldron(PlayerInteractEvent.RightClickBlock event) {
         IBlockState state = event.getWorld().getBlockState(event.getPos());
         ItemStack held = event.getItemStack();
-        IBlockState next = getWaterCauldronResult(state, held);
+        IBlockState next = getWaterCauldronResult(event.getWorld(), event.getPos(), state, held);
         if (next == null) {
             return;
         }
@@ -65,7 +66,7 @@ public final class FDCauldronEvents {
 
     public static boolean tryDispenseIntoCauldron(World world, BlockPos pos, ItemStack stack) {
         IBlockState state = world.getBlockState(pos);
-        IBlockState next = getWaterCauldronResult(state, stack);
+        IBlockState next = getWaterCauldronResult(world, pos, state, stack);
         if (state.getBlock() instanceof BlockFDCauldron) {
             return ((BlockFDCauldron) state.getBlock()).tryDispense(world, pos, state, stack);
         }
@@ -80,9 +81,10 @@ public final class FDCauldronEvents {
     }
 
     @Nullable
-    private static IBlockState getWaterCauldronResult(IBlockState state, ItemStack held) {
-        if (!FDLConfig.enableCauldronRecipes || held.isEmpty() || state.getBlock() != Blocks.CAULDRON
-            || state.getValue(BlockCauldron.LEVEL) != 3) {
+    private static IBlockState getWaterCauldronResult(World world, BlockPos pos,
+                                                       IBlockState state, ItemStack held) {
+        if (!FDLConfig.enableCauldronRecipes || held.isEmpty()
+            || !isFullWaterCauldron(world, pos, state)) {
             return null;
         }
         if (held.getItem() == FDItems.FOODS.get(FDFood.LEMON_SLICE)) {
@@ -95,6 +97,13 @@ public final class FDCauldronEvents {
             }
         }
         return null;
+    }
+
+    private static boolean isFullWaterCauldron(World world, BlockPos pos, IBlockState state) {
+        if (state.getBlock() == Blocks.CAULDRON) {
+            return state.getValue(BlockCauldron.LEVEL) == 3;
+        }
+        return InspirationsCompat.isFullPlainWaterCauldron(world, pos, state);
     }
 
     private static ItemStack container(ItemStack stack) {

@@ -148,12 +148,43 @@ public final class NutritionCompat {
         return type != FoodType.JELLO && type != FoodType.COOKIE;
     }
 
-    @SuppressWarnings("unchecked")
     private static int addFoods(Object nutrient, Field foodItemsField, Set<Item> foods)
-        throws IllegalAccessException {
+        throws ReflectiveOperationException {
         if (nutrient == null) {
             return 0;
         }
+        try {
+            return addScaledFoods(nutrient, foods);
+        } catch (ClassNotFoundException | NoSuchMethodException exception) {
+            return addItemStackFoods(nutrient, foodItemsField, foods);
+        }
+    }
+
+    private static int addScaledFoods(Object nutrient, Set<Item> foods)
+        throws ReflectiveOperationException {
+        Class<?> scaledItemStackClass = Class.forName(
+            "ca.wescook.nutrition.nutrients.Nutrient$ScaledItemStack");
+        Method getScaledItemStack = nutrient.getClass()
+            .getMethod("getScaledItemStack", ItemStack.class);
+        Method addScaledItemStack = nutrient.getClass()
+            .getMethod("addScaledItemStack", scaledItemStackClass);
+        int added = 0;
+        for (Item item : foods) {
+            ItemStack candidate = new ItemStack(item);
+            if (getScaledItemStack.invoke(nutrient, candidate) == null) {
+                Object scaledItemStack = scaledItemStackClass
+                    .getConstructor(ItemStack.class, float.class)
+                    .newInstance(candidate, 1.0F);
+                addScaledItemStack.invoke(nutrient, scaledItemStack);
+                added++;
+            }
+        }
+        return added;
+    }
+
+    @SuppressWarnings("unchecked")
+    private static int addItemStackFoods(Object nutrient, Field foodItemsField, Set<Item> foods)
+        throws IllegalAccessException {
         List<ItemStack> entries = (List<ItemStack>) foodItemsField.get(nutrient);
         if (entries == null) {
             entries = new ArrayList<>();

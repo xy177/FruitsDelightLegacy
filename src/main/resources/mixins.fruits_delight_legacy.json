@@ -18,7 +18,6 @@
     "EntityThrowableMixin",
     "FoodStatsMixin",
     "JellyJumpMixin",
-    "NutritionNutrientListMixin",
     "ProjectileHelperMixin",
     "ShulkerBulletAccessor"
   ],
