@@ -66,7 +66,7 @@ public final class FDItems {
         fruitPlantable(FruitType.BLUEBERRY, "blueberry", 2, 0.3F, true, FDPlants.BLUEBERRY_BUSH,
             FDPlants.BLUEBERRY_BUSH.getPlantedState());
         providerFruit(FruitType.GLOWBERRY, "glowberry", 2, 0.1F, false,
-            "da:glow_berry", "depthsupdate:glow_berries");
+            "farmers_future_delight:glow_berries", "da:glow_berry", "depthsupdate:glow_berries");
         fruit(FruitType.HAMIMELON, "hamimelon_slice", 2, 0.3F, true);
         fruit(FruitType.HAWBERRY, "hawberry", 2, 0.3F, true);
         fruit(FruitType.LYCHEE, "lychee", 2, 0.3F, true);
@@ -81,7 +81,7 @@ public final class FDItems {
             FDPlants.CRANBERRY_BUSH.getPlantedState());
         fruit(FruitType.MANGOSTEEN, "mangosteen", 3, 0.3F, false);
         providerFruit(FruitType.SWEETBERRY, "sweetberry", 2, 0.1F, false,
-            "futuremc:sweet_berries");
+            "farmers_future_delight:sweet_berries", "futuremc:sweet_berries");
         fruit(FruitType.BAYBERRY, "bayberry", 2, 0.3F, true);
         fruit(FruitType.KIWI, "kiwi", 3, 0.3F, true);
         fruit(FruitType.FIG, "fig", 3, 0.3F, false);

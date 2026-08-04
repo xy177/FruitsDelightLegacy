@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "xy177.fruitsdelightlegacy.mixin",
+  "refmap": "mixins.fruits_delight_legacy.refmap.json",
+  "compatibilityLevel": "JAVA_8",
+  "plugin": "xy177.fruitsdelightlegacy.core.FruitsDelightLegacyInspirationsMixinPlugin",
+  "mixins": [
+    "InspirationsCauldronMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

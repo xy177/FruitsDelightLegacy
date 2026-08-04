@@ -37,7 +37,7 @@ import xy177.fruitsdelightlegacy.common.world.FDPlantWorldGenerator;
     name = FruitsDelightLegacy.NAME,
     version = FruitsDelightLegacy.VERSION,
     dependencies = "required-after:farmersdelight;required-after:mixinbooter@[10.7,);"
-        + "after:futuremc;after:da;after:depthsupdate;after:suikecherry;after:biomesoplenty;"
+        + "after:farmers_future_delight;after:futuremc;after:da;after:depthsupdate;after:suikecherry;after:biomesoplenty;"
         + "after:bonsaitrees;after:nutrition;after:toughasnails;before:sereneseasons",
     acceptedMinecraftVersions = "[1.12.2]"
 )
@@ -45,7 +45,7 @@ import xy177.fruitsdelightlegacy.common.world.FDPlantWorldGenerator;
 public final class FruitsDelightLegacy {
     public static final String MODID = "fruits_delight_legacy";
     public static final String NAME = "Fruits Delight Legacy";
-    public static final String VERSION = "1.0.1";
+    public static final String VERSION = "1.0.2";
     public static final CreativeTabs CREATIVE_TAB = FDCreativeTab.INSTANCE;
 
     private static Logger logger;

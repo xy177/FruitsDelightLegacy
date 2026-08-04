@@ -70,6 +70,9 @@ public final class FDOreDictionary {
 
     private static void registerFruit(String oreName, FruitType fruit) {
         Item item = fruit.getFruit();
-        OreDictionary.registerOre(oreName, new ItemStack(item));
+        ItemStack stack = new ItemStack(item);
+        if (!matchesOre(oreName, stack)) {
+            OreDictionary.registerOre(oreName, stack);
+        }
     }
 }
