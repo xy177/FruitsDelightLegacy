@@ -1,23 +1,18 @@
 package xy177.fruitsdelightlegacy.common.world;
 
-import java.util.ArrayList;
-import java.util.EnumMap;
-import java.util.List;
-import java.util.Map;
 import java.util.Random;
-import java.util.function.Predicate;
 
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockSand;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.init.Blocks;
-import net.minecraft.util.ResourceLocation;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
 import net.minecraft.world.biome.Biome;
 import net.minecraft.world.chunk.IChunkProvider;
 import net.minecraft.world.gen.IChunkGenerator;
 import net.minecraftforge.fml.common.IWorldGenerator;
+import xy177.fruitsdelightlegacy.common.config.FDLConfig;
 import xy177.fruitsdelightlegacy.common.registry.FDPlants;
 
 public final class FDPlantWorldGenerator implements IWorldGenerator {
@@ -42,12 +37,6 @@ public final class FDPlantWorldGenerator implements IWorldGenerator {
         PINEAPPLE
     }
 
-    private static final Map<Plant, List<Predicate<Biome>>> EXTRA_BIOME_MATCHERS = new EnumMap<>(Plant.class);
-
-    public static void registerBiomeMatcher(Plant plant, Predicate<Biome> matcher) {
-        EXTRA_BIOME_MATCHERS.computeIfAbsent(plant, key -> new ArrayList<>()).add(matcher);
-    }
-
     @Override
     public void generate(Random random, int chunkX, int chunkZ, World world,
                          IChunkGenerator chunkGenerator, IChunkProvider chunkProvider) {
@@ -59,16 +48,22 @@ public final class FDPlantWorldGenerator implements IWorldGenerator {
         for (FDPlants.Tree tree : FDPlants.Tree.values()) {
             Plant plant = Plant.valueOf(tree.name());
             BlockPos sample = surface(world, originX + random.nextInt(16) + 8, originZ + random.nextInt(16) + 8);
-            if (matches(plant, world.getBiome(sample)) && random.nextInt(tree.getSpawnRarity()) == 0) {
+            if (matches(plant, world.getBiome(sample))
+                && random.nextInt(FDLConfig.getTreeSpawnRarity(tree)) == 0) {
                 new WorldGenFruitTree(tree, true, false).generate(world, random, sample);
             }
         }
 
-        generateBushPatch(world, random, originX, originZ, Plant.BLUEBERRY, FDPlants.BLUEBERRY_BUSH, 32);
-        generateBushPatch(world, random, originX, originZ, Plant.LEMON, FDPlants.LEMON_TREE, 32);
-        generateBushPatch(world, random, originX, originZ, Plant.CRANBERRY, FDPlants.CRANBERRY_BUSH, 32);
-        generateSandPatch(world, random, originX, originZ, Plant.HAMIMELON, FDPlants.HAMIMELON, 64, 24);
-        generateSandPatch(world, random, originX, originZ, Plant.PINEAPPLE, FDPlants.WILD_PINEAPPLE, 32, 24);
+        generateBushPatch(world, random, originX, originZ, Plant.BLUEBERRY, FDPlants.BLUEBERRY_BUSH,
+            FDLConfig.blueberryBushSpawnRarity);
+        generateBushPatch(world, random, originX, originZ, Plant.LEMON, FDPlants.LEMON_TREE,
+            FDLConfig.lemonTreeSpawnRarity);
+        generateBushPatch(world, random, originX, originZ, Plant.CRANBERRY, FDPlants.CRANBERRY_BUSH,
+            FDLConfig.cranberryBushSpawnRarity);
+        generateSandPatch(world, random, originX, originZ, Plant.HAMIMELON, FDPlants.HAMIMELON,
+            FDLConfig.hamimelonSpawnRarity, 24);
+        generateSandPatch(world, random, originX, originZ, Plant.PINEAPPLE, FDPlants.WILD_PINEAPPLE,
+            FDLConfig.pineappleSpawnRarity, 24);
     }
 
     private void generateBushPatch(World world, Random random, int originX, int originZ,
@@ -121,67 +116,9 @@ public final class FDPlantWorldGenerator implements IWorldGenerator {
     }
 
     public static boolean matches(Plant plant, Biome biome) {
-        ResourceLocation registryName = biome.getRegistryName();
-        String id = registryName == null ? "" : registryName.toString();
-        if (matchesVanilla(plant, id)) {
-            return true;
+        if (biome.getRegistryName() == null) {
+            return false;
         }
-        List<Predicate<Biome>> matchers = EXTRA_BIOME_MATCHERS.get(plant);
-        if (matchers != null) {
-            for (Predicate<Biome> matcher : matchers) {
-                if (matcher.test(biome)) {
-                    return true;
-                }
-            }
-        }
-        return false;
-    }
-
-    private static boolean matchesVanilla(Plant plant, String biome) {
-        switch (plant) {
-            case ORANGE:
-            case APPLE:
-            case KIWI:
-            case FIG:
-                return isAny(biome, "minecraft:forest");
-            case LYCHEE:
-            case MANGO:
-                return isAny(biome, "minecraft:jungle");
-            case BAYBERRY:
-                return isAny(biome, "minecraft:swampland");
-            case MANGOSTEEN:
-            case DURIAN:
-                return isAny(biome, "minecraft:swampland", "minecraft:jungle");
-            case HAWBERRY:
-                return isAny(biome, "minecraft:taiga");
-            case PERSIMMON:
-                return isAny(biome, "minecraft:taiga_cold", "minecraft:ice_flats");
-            case PEAR:
-                return isAny(biome, "minecraft:birch_forest");
-            case PEACH:
-                return isAny(biome, "minecraft:jungle");
-            case LEMON:
-                return isAny(biome, "minecraft:plains");
-            case CRANBERRY:
-                return isAny(biome, "minecraft:swampland", "minecraft:jungle", "minecraft:roofed_forest");
-            case BLUEBERRY:
-                return isAny(biome, "minecraft:taiga", "minecraft:taiga_cold", "minecraft:ice_flats",
-                    "minecraft:swampland", "minecraft:extreme_hills", "minecraft:extreme_hills_with_trees");
-            case HAMIMELON:
-                return isAny(biome, "minecraft:desert");
-            case PINEAPPLE:
-                return isAny(biome, "minecraft:beaches");
-            default:
-                return false;
-        }
-    }
-
-    private static boolean isAny(String value, String... expected) {
-        for (String candidate : expected) {
-            if (candidate.equals(value)) {
-                return true;
-            }
-        }
-        return false;
+        return FDLConfig.isBiomeAllowed(plant.name(), biome.getRegistryName().toString());
     }
 }

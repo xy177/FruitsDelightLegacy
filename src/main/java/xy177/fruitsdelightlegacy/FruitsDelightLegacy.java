@@ -16,7 +16,6 @@ import net.minecraftforge.fml.common.event.FMLPostInitializationEvent;
 import net.minecraftforge.fml.common.event.FMLPreInitializationEvent;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
 import net.minecraftforge.fml.common.registry.GameRegistry;
-import xy177.fruitsdelightlegacy.common.compat.biomes.BOPBiomeCompat;
 import xy177.fruitsdelightlegacy.common.compat.bonsai.BonsaiTreesCompat;
 import xy177.fruitsdelightlegacy.common.compat.cherry.CherryOnCompat;
 import xy177.fruitsdelightlegacy.common.compat.nutrition.NutritionCompat;
@@ -45,7 +44,7 @@ import xy177.fruitsdelightlegacy.common.world.FDPlantWorldGenerator;
 public final class FruitsDelightLegacy {
     public static final String MODID = "fruits_delight_legacy";
     public static final String NAME = "Fruits Delight Legacy";
-    public static final String VERSION = "1.0.2";
+    public static final String VERSION = "1.0.3";
     public static final CreativeTabs CREATIVE_TAB = FDCreativeTab.INSTANCE;
 
     private static Logger logger;
@@ -65,7 +64,6 @@ public final class FruitsDelightLegacy {
         BonsaiTreesCompat.init();
         ToughAsNailsCompat.registerDrinks();
         CherryOnCompat.init();
-        BOPBiomeCompat.init();
         FDRecipeRegistry.registerRuntimeRecipes();
     }
 
